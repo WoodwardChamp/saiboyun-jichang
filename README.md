@@ -179,3 +179,7 @@
 
 相关关键词：赛博云测速、赛博云节点、赛博云倍率、赛博云机场怎么样、赛博云套餐、赛博云与赔钱机场、赛博云与星维、TUIC机场、Hysteria2机场、机场测速2026、低价机场、按量机场
 </details>
+
+## 双核优选与低价补位
+
+需要替代选择时，先按使用周期与线路偏好筛选：[秒连云](https://github.com/WoodwardChamp/miaolianyun-jichang)适合月付场景对照，[MESL](https://github.com/WoodwardChamp/46-mesl-jichang)适合高客单线路对照；若首购预算更重要，则查看[三毛机场 2.0](https://github.com/WoodwardChamp/sanmao-jichang)。各服务条款独立，购买前以对应仓库记载的价格、周期、协议及设备限制为准。
